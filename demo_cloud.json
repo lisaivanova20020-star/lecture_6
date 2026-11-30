@@ -1,0 +1,42 @@
+{
+  "expenses": {
+    "expense_0": {
+      "category": "Зарплата",
+      "description": "",
+      "amount": 100000.0,
+      "date": ""
+    },
+    "expense_1": {
+      "category": "Офис",
+      "description": "",
+      "amount": 15000.0,
+      "date": ""
+    },
+    "expense_1796032632_433779": {
+      "category": "Маркетинг",
+      "description": "Маркетинг",
+      "amount": 15000.0,
+      "date": "2026-11-30 19:57:12"
+    }
+  },
+  "incomes": {
+    "income_1796029883_023039": {
+      "category": "Продажи",
+      "description": "продажи",
+      "amount": 120000.0,
+      "date": "2026-11-30 19:11:23"
+    },
+    "income_1796029959_420879": {
+      "category": "Услуги",
+      "description": "услуги",
+      "amount": 12000.0,
+      "date": "2026-11-30 19:12:39"
+    },
+    "income_1796031572_711671": {
+      "category": "Инвестиции",
+      "description": "инвестиции",
+      "amount": 30000.0,
+      "date": "2026-11-30 19:39:32"
+    }
+  }
+}
